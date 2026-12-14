@@ -1,0 +1,15 @@
+.{
+    .name = .libcaesar,
+    .version = "0.0.0",
+    .fingerprint = 0x3d43388548b66a09, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.16.0-dev.2736+3b515fbed",
+    .dependencies = .{
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README",
+    },
+}
