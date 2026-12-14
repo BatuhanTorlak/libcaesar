@@ -1,4 +1,4 @@
-pub const aes256 = @import("aes256.zig");
+pub const aes = @import("aes.zig");
 
 test "Run All Subtests" {
     const testing = @import("std").testing;
