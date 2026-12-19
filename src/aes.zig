@@ -453,7 +453,7 @@ fn wordSubWord(word: u32) u32 {
 }
 
 fn Aes(comptime key_size_bits: KeySize) type {
-    return struct {
+    return extern struct {
         const Self = @This();
         pub const key_size: usize = key_size_bits.toSize();
         const round_count: usize = key_size_bits.roundCount();
@@ -636,7 +636,6 @@ inline fn bytesToWord(comptime bytes: [4]u8) u32 {
     return @bitCast(bytes);
 }
 
-// Uses so much stack, maybe switch to threadlocal storage or heap
 // Testing Tools
 
 const builtin = @import("builtin");
